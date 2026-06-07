@@ -5,7 +5,7 @@ import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import com.codeying.component.ApiResult;
 import com.codeying.component.PagerFooterVO;
-import com.codeying.entity.Admin;
+import com.codeying.entity.Admin; 
 import com.codeying.service.AdminService;
 import com.codeying.utils.CommonUtils;
 import org.springframework.beans.factory.annotation.Autowired;
